@@ -1,5 +1,7 @@
 # لينكس المستوى التالت
 
+النسخة الإنجليزية: [linux-level-three-en](https://github.com/ahmed-diaa1/linux-level-three-en)  
+
 ده المستوى التالت بعد [المستوى التاني](https://github.com/ahmed-diaa1/linux-level-two)  
 اللي هناك قرا الأرقام من بره  
 واللي هنا بيدخل إعدادات النواة والعزل وسلامة الحزم  
